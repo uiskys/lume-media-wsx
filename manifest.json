@@ -1,0 +1,215 @@
+{
+ "updatedAt": "2026-12-09T18:54:12.463301Z",
+ "creator": "吴思晓",
+ "items": [
+  {
+   "id": "vlog-01",
+   "title": "联发入企培训",
+   "category": "vlog",
+   "video": "videos/vlog-01.mp4",
+   "poster": "posters/vlog-01.jpg",
+   "seconds": 101.3,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "vlog-02",
+   "title": "王相入企服务 · 传统文化教育行业",
+   "category": "vlog",
+   "video": "videos/vlog-02.mp4",
+   "poster": "posters/vlog-02.jpg",
+   "seconds": 80.1,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "vlog-03",
+   "title": "王相入企服务 · Claude 实操",
+   "category": "vlog",
+   "video": "videos/vlog-03.mp4",
+   "poster": "posters/vlog-03.jpg",
+   "seconds": 75.8,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "vlog-04",
+   "title": "合乐入企 · 高价值服务",
+   "category": "vlog",
+   "video": "videos/vlog-04.mp4",
+   "poster": "posters/vlog-04.jpg",
+   "seconds": 84.8,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-01",
+   "title": "这些提示词，挖出 AI 的真本事",
+   "category": "koubo",
+   "video": "videos/koubo-01.mp4",
+   "poster": "posters/koubo-01.jpg",
+   "seconds": 117.2,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-02",
+   "title": "AI 视频工具，谁才是顶流",
+   "category": "koubo",
+   "video": "videos/koubo-02.mp4",
+   "poster": "posters/koubo-02.jpg",
+   "seconds": 120.5,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-03",
+   "title": "AI 视频换机位自由",
+   "category": "koubo",
+   "video": "videos/koubo-03.mp4",
+   "poster": "posters/koubo-03.jpg",
+   "seconds": 72.3,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-04",
+   "title": "AI 新模型，谁才是你的办公主力",
+   "category": "koubo",
+   "video": "videos/koubo-04.mp4",
+   "poster": "posters/koubo-04.jpg",
+   "seconds": 50.9,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "koubo-05",
+   "title": "LibTV 一键换角度拍摄",
+   "category": "koubo",
+   "video": "videos/koubo-05.mp4",
+   "poster": "posters/koubo-05.jpg",
+   "seconds": 72.3,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-06",
+   "title": "AI 工作流不是越自动越省事",
+   "category": "koubo",
+   "video": "videos/koubo-06.mp4",
+   "poster": "posters/koubo-06.jpg",
+   "seconds": 135.2,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "koubo-07",
+   "title": "你的 AI 搭子背后的公司上市了",
+   "category": "koubo",
+   "video": "videos/koubo-07.mp4",
+   "poster": "posters/koubo-07.jpg",
+   "seconds": 47.3,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "koubo-08",
+   "title": "街拍女装视频",
+   "category": "koubo",
+   "video": "videos/koubo-08.mp4",
+   "poster": "posters/koubo-08.jpg",
+   "seconds": 79.2,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "koubo-09",
+   "title": "扣子下线，这个信号你看懂了吗",
+   "category": "koubo",
+   "video": "videos/koubo-09.mp4",
+   "poster": "posters/koubo-09.jpg",
+   "seconds": 93.1,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-10",
+   "title": "GPT 一句话生成 GIF 动图",
+   "category": "koubo",
+   "video": "videos/koubo-10.mp4",
+   "poster": "posters/koubo-10.jpg",
+   "seconds": 64.8,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-11",
+   "title": "KIMI 建模靠嘴就行",
+   "category": "koubo",
+   "video": "videos/koubo-11.mp4",
+   "poster": "posters/koubo-11.jpg",
+   "seconds": 65.5,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-12",
+   "title": "小豆",
+   "category": "koubo",
+   "video": "videos/koubo-12.mp4",
+   "poster": "posters/koubo-12.jpg",
+   "seconds": 87,
+   "orientation": "landscape",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "id": "koubo-13",
+   "title": "重庆婚庆峰会",
+   "category": "koubo",
+   "video": "videos/koubo-13.mp4",
+   "poster": "posters/koubo-13.jpg",
+   "seconds": 74.1,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-14",
+   "title": "5 种运镜，让 AI 镜头拍出电影感",
+   "category": "koubo",
+   "video": "videos/koubo-14.mp4",
+   "poster": "posters/koubo-14.jpg",
+   "seconds": 76.8,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "id": "koubo-15",
+   "title": "自媒体人必装 7 个 AI 视频动效 Skill",
+   "category": "koubo",
+   "video": "videos/koubo-15.mp4",
+   "poster": "posters/koubo-15.jpg",
+   "seconds": 97.3,
+   "orientation": "portrait",
+   "width": 1080,
+   "height": 1920
+  }
+ ]
+}
